@@ -1,0 +1,46 @@
+/* tema_oscuro.qss */
+QMainWindow, QDialog, QWidget {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+QPushButton {
+    background-color: #3c3c3c;
+    color: white;
+    border: 1px solid #555;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+QPushButton:hover {
+    background-color: #4a4a4a;
+}
+
+QPushButton:pressed {
+    background-color: #2a2a2a;
+}
+
+QTableWidget {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    gridline-color: #3c3c3c;
+}
+
+QHeaderView::section {
+    background-color: #3c3c3c;
+    color: white;
+    padding: 4px;
+    border: 1px solid #555;
+}
+
+QLineEdit, QComboBox, QTextEdit {
+    background-color: #3c3c3c;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 3px;
+    padding: 3px;
+}
+
+QLabel {
+    color: #e0e0e0;
+}

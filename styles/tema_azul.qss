@@ -1,0 +1,46 @@
+/* tema_azul.qss */
+QMainWindow, QDialog, QWidget {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+}
+
+QPushButton {
+    background-color: #1976d2;
+    color: white;
+    border: 1px solid #0d47a1;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+QPushButton:hover {
+    background-color: #1565c0;
+}
+
+QPushButton:pressed {
+    background-color: #0d47a1;
+}
+
+QTableWidget {
+    background-color: white;
+    color: #0d47a1;
+    gridline-color: #bbdefb;
+}
+
+QHeaderView::section {
+    background-color: #1976d2;
+    color: white;
+    padding: 4px;
+    border: 1px solid #0d47a1;
+}
+
+QLineEdit, QComboBox, QTextEdit {
+    background-color: white;
+    color: #0d47a1;
+    border: 1px solid #1976d2;
+    border-radius: 3px;
+    padding: 3px;
+}
+
+QLabel {
+    color: #0d47a1;
+}

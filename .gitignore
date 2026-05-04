@@ -1,0 +1,6 @@
+*.db 
+*.exe 
+*.dll 
+__pycache__/ 
+build/ 
+dist/ 
